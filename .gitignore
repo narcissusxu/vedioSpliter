@@ -1,0 +1,41 @@
+# Python 字节码和缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+.venv/
+env/
+.env
+env.bak/
+
+# PyInstaller 构建产物
+build/
+dist/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# 日志
+*.log
+logs/
+
+# 测试和覆盖率缓存
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
